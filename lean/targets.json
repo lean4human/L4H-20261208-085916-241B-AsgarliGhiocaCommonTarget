@@ -9,5 +9,34 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-085916-241B-AsgarliGhiocaCommonTarget",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every prime $p$, let $K_p=\\overline{\\mathbb{F}}_p$ be the algebraic closure of the field with $p$ elements. Let $g\\in K_p[z]$ have $\\deg g\\ge 2$ and suppose $g(x+y)\\ne g(x)+g(y)$ for some $x,y\\in K_p$. For each $\\lambda\\in K_p$, set $g_\\lambda(z)=g(z)+\\lambda$. Is the following set infinite for every triple $\\alpha_1,\\alpha_2,\\beta\\in K_p$?\n\n$$\nC_g(\\alpha_1,\\alpha_2;\\beta)\n= \\left\\{\\lambda\\in K_p \\;\\middle|\\;\n\\exists\\,m,n\\in\\mathbb{Z}_{>0},\\quad\ng_\\lambda^{\\circ m}(\\alpha_1)=g_\\lambda^{\\circ n}(\\alpha_2)=\\beta\n\\right\\}.\n$$",
+          "title": "Asgarli–Ghioca Question 9.9 on Common Targets of Polynomial Orbits in Positive Characteristic",
+          "value": "The question tests whether nonadditivity alone guarantees infinitely many common-target parameters when the monomial family is enlarged to arbitrary polynomial shifts over the algebraic closure of a finite field."
+        },
+        "zh": {
+          "statement": "对每个素数 $p$，令 $K_p=\\overline{\\mathbb{F}}_p$ 为具有 $p$ 个元素的域的代数闭包。设 $g\\in K_p[z]$ 且 $\\deg g\\ge 2$，并且存在 $x,y\\in K_p$ 使 $g(x+y)\\ne g(x)+g(y)$。对每个 $\\lambda\\in K_p$，令 $g_\\lambda(z)=g(z)+\\lambda$。对每个三元组 $\\alpha_1,\\alpha_2,\\beta\\in K_p$，下列集合是否无限？\n\n$$\nC_g(\\alpha_1,\\alpha_2;\\beta)\n= \\left\\{\\lambda\\in K_p \\;\\middle|\\;\n\\exists\\,m,n\\in\\mathbb{Z}_{>0},\\quad\ng_\\lambda^{\\circ m}(\\alpha_1)=g_\\lambda^{\\circ n}(\\alpha_2)=\\beta\n\\right\\}.\n$$",
+          "title": "正特征下多项式轨道的共同目标（Asgarli–Ghioca 问题 9.9）",
+          "value": "把单项式族推广为任意多项式的常数平移族后，这个问题检验在有限域的代数闭包上，仅凭非加性是否足以保证两条轨道有无穷多个可命中共同目标的参数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Shamil Asgarli",
+          "Dragos Ghioca"
+        ],
+        "locator": "§9.4, Question 9.9 and equation (9.4.3), p. 34. See also §1.1, p. 1, for notation and positive compositional iterates.",
+        "path": "README.md",
+        "prior_credit": "Shamil Asgarli and Dragos Ghioca posed the question and reported numerical evidence for one polynomial in §9.4, Table 8. At the cited TrureTuring revision, AsgarliGhiocaCommonTargetRefutation.result refutes the full universal assertion using the degree-twelve polynomial z + (z^4 + z)^3 in characteristic two.",
+        "revision": "71ff1aa6145e7940b97e0e3227ed394aa013cd02",
+        "sha256": "f2a9de3450b72c65fc164b815d9a417d62cc5671f8d375470d49f174f306c1eb"
+      },
+      "state": "preparing",
+      "target_digest": "9d0071d30d04a76235f60a4605c8774d9cc8f339f716a9c73e5c39244c399989"
+    }
+  }
 }
