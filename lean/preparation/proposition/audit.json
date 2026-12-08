@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "prime-and-field",
+      "conclusion": "The theorem asserts infinitude for each prime and all the admissible data over that field.",
+      "definitions": "ZMod p is the prime field under Fact p.Prime. Its Mathlib algebraic closure represents the fixed algebraic closure from §1.1.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "There is no restriction on the prime beyond primality. A single closure is used throughout the statement.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "The outer binder ranges over every natural prime p.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "degree-and-coefficients",
+      "conclusion": "Each admissible polynomial is subject to the common-target infinitude assertion.",
+      "definitions": "The polynomial ring is over AlgebraicClosure (ZMod p). The lower bound of two makes natDegree agree with ordinary degree.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "The degree is at least two, including equality and irrespective of divisibility by p.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "The binder ranges over all polynomials with coefficients in the same closure.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "nonadditivity",
+      "conclusion": "The target asks for infinitude whenever both hypotheses on g hold.",
+      "definitions": "The additivity condition is on evaluation of g as a map on the algebraic closure.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "The same polynomial must satisfy the degree and the failure-of-additivity conditions.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "The negated universal runs over x and y in K_p, equivalent classically to a failure for some pair.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "marked-points-and-infinitude",
+      "conclusion": "Infinitude counts distinct parameters, regardless of the number of times witnessing a given parameter.",
+      "definitions": "Set.Infinite expresses infinitude of the set of parameters in K_p for the chosen triple.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "The degree and nonadditivity hypotheses apply uniformly across all triples.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "All three marked points vary independently over K_p, with no distinctness assumption.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "shift-family",
+      "conclusion": "Both strict forward orbits contain the prescribed beta for each parameter in the set.",
+      "definitions": "The self-map sends z to g.eval z plus the parameter, and the iterate notation denotes composition.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "The same g and same lambda occur in the two hit equalities.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "A single parameter in K_p serves both orbits. Each point has its own iterate time.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+      "clause": "strict-hit-times",
+      "conclusion": "The membership predicate captures exactly the two hits required by equation (9.4.3).",
+      "definitions": "Natural-number iteration is composition. The two equalities to beta express the source's chained equality.",
+      "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+      "hypotheses": "Both times must be positive, and they are allowed to coincide.",
+      "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+      "quantifiers": "For each candidate parameter, m and n are separately existential and each is positive.",
+      "scope_and_credit": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems. Shamil Asgarli and Dragos Ghioca posed Question 9.9 in arXiv v1 on 8 August 2025, retained it in v2 and the journal edition, and supplied numerical evidence in Table 8. TrureTuring's later certified refutation is AsgarliGhiocaCommonTargetRefutation.result at 319003fd4fb142c40fd66dcc33ac1295944461b1. Loning authored the fixed Lean proof commit 19b95823059255b3b06e61fd047cebb5ef107e73.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "a5ba009ac1626d215f67eba7726dc3d5a032e18f0ed86a4e4c54849c881873b2",
+  "repository": "lean4human/L4H-20261208-085916-241B-AsgarliGhiocaCommonTarget",
+  "reviewer_operation": "site-review-p8kOxQmxCINlE8bXsyZd1H7NCJahs5V5oFC3BtWK6Nk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §9.4, Question 9.9 and equation (9.4.3), p. 34. Section 1.1 on p. 1 specifies the algebraic closure notation and positive compositional iterates. The four occurrences of the overbar in the question specify coefficients, parameter in the prose, marked points and the parameter in the set. The authors posit infinitude for all eligible data. Table 8 concerns one example. The frozen bilingual publication, frozen manuscript and exact repository Target.lean match the complete original Question 9.9. The first preprint and the journal edition have the same question and scope.",
+  "source_digest": "f2a9de3450b72c65fc164b815d9a417d62cc5671f8d375470d49f174f306c1eb",
+  "target_id": "proposition"
+}

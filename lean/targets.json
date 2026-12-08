@@ -24,6 +24,30 @@
           "value": "把单项式族推广为任意多项式的常数平移族后，这个问题检验在有限域的代数闭包上，仅凭非加性是否足以保证两条轨道有无穷多个可命中共同目标的参数。"
         }
       },
+      "review": {
+        "boundary_cases": "The statement includes p = 2, degree exactly two, equal starting points and a starting point equal to the target. Strict orbits require positive times even in the last case.",
+        "correspondence": {
+          "conclusion": "For every alpha_1, alpha_2 and beta in K_p the parameters for which two independently positive iterates reach beta form an infinite set.",
+          "correspondence": "Target.lean uses the same closure for the polynomial, its arguments, the marked points and the parameter. Its two equality clauses share the parameter and both end at beta.",
+          "definitions": "K_p is the algebraic closure of the field with p elements. For each lambda, the map is g plus lambda, and powers in (9.4.3) are compositional iterates.",
+          "hypotheses": "Prime p, g with coefficients in K_p, degree at least two, and failure of the additive identity somewhere in K_p.",
+          "reviewer": "site-review-p8kOxQmxCINlE8bXsyZd1H7NCJahs5V5oFC3BtWK6Nk",
+          "scope": "This is the universal positive assertion in Question 9.9 for polynomial shifts. Conjectures 2.6, 9.1 and 9.2 and the least-arity question 9.10 specify distinct problems.",
+          "source_statement": "Shamil Asgarli and Dragos Ghioca, arXiv:2508.06279v2, §9.4, Question 9.9 and equation (9.4.3), p. 34. Section 1.1 on p. 1 specifies the algebraic closure notation and positive compositional iterates."
+        },
+        "dependencies": "Equation (9.4.3) gives the set and §1.1 fixes the field and the iterate convention. The Lean target uses Mathlib's ZMod, AlgebraicClosure, polynomial evaluation, Function.iterate and Set.Infinite.",
+        "domains": "All field-valued data use AlgebraicClosure (ZMod p). The outer characteristic and the iterate times are natural numbers, with explicit primality and positivity requirements.",
+        "evidence": {
+          "audit_sha256": "5fe565ae4a035f1eba94d4570cee3f3e5b82ba49d3aec846de6b583e7b77a252",
+          "owner_pull_request": 1,
+          "proposal_sha256": "a5ba009ac1626d215f67eba7726dc3d5a032e18f0ed86a4e4c54849c881873b2"
+        },
+        "nonvacuity": "For example, z cubed plus z in characteristic five meets the hypotheses and is the test polynomial in Table 8. Nonconstant nonadditive polynomials of degree at least two also occur in characteristic two.",
+        "preparer": "site-publication-71ff1aa6145e7940b97e0e3227ed394aa013cd02",
+        "reviewer": "site-review-p8kOxQmxCINlE8bXsyZd1H7NCJahs5V5oFC3BtWK6Nk",
+        "source_sha256": "f2a9de3450b72c65fc164b815d9a417d62cc5671f8d375470d49f174f306c1eb",
+        "target_digest": "9d0071d30d04a76235f60a4605c8774d9cc8f339f716a9c73e5c39244c399989"
+      },
       "source": {
         "authors": [
           "Shamil Asgarli",
@@ -35,7 +59,7 @@
         "revision": "71ff1aa6145e7940b97e0e3227ed394aa013cd02",
         "sha256": "f2a9de3450b72c65fc164b815d9a417d62cc5671f8d375470d49f174f306c1eb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9d0071d30d04a76235f60a4605c8774d9cc8f339f716a9c73e5c39244c399989"
     }
   }
